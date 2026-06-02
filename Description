@@ -1,0 +1,26 @@
+# Research Assistant
+
+## 📌 Project Description
+Research Assistant is a web-based application that helps users efficiently collect, organize, search, and manage research information. The system simplifies the research process by providing an intuitive interface for storing and accessing data.
+
+## 🚀 Features
+- User Authentication and Authorization
+- Research Data Management
+- Search and Filtering Functionality
+- Organized Information Storage
+- Responsive User Interface
+- Secure Data Handling
+
+## 🛠️ Tech Stack
+- Java
+- Spring Boot
+- MySQL
+- HTML
+- CSS
+- JavaScript
+- Git & GitHub
+
+## ⚙️ Installation
+1. Clone the repository
+```bash
+git clone <repository-url>
